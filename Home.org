@@ -1,0 +1,6 @@
+Welcome to the spring-boot-form wiki!
+
+![image]([[https://github.com/drrc1709/spring-boot-form/assets/50565417/b05fbb79-b52a-48be-909b-ae5466ebb796]])
+
+
+[[https://github.com/drrc1709/spring-boot-form/assets/50565417/b05fbb79-b52a-48be-909b-ae5466ebb796]]
